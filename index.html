@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEDIA LAB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MEDIA LAB</h1>
+    <p>Digital Media Collection</p>
+</header>
+
+<main class="container">
+
+    <h2>My Media Collection</h2>
+    <p class="subtitle">Koleksi foto, video, dan audio saya</p>
+
+</div>
+
+
+    <div class="media-container">
+
+         <!-- TOMBOL TAMBAH MEDIA -->
+        <div class="upload-section">
+
+            <h3>Tambah Media Baru</h3>
+
+            <input
+                type="file"
+                id="mediaInput"
+                accept="image/*,video/*,audio/*"
+                multiple
+                hidden
+            >
+
+            <button
+                type="button"
+                onclick="document.getElementById('mediaInput').click()"
+            >
+                + Tambah Media
+            </button>
+
+        <!-- GAMBAR -->
+        <div class="media-card">
+            <h3>My Picture</h3>
+            <img src="media/gambar.jpg" alt="Foto koleksi">
+            <p>Foto koleksi MEDIA LAB</p>
+        </div>
+
+        <!-- VIDEO -->
+        <div class="media-card">
+            <h3>My Video</h3>
+            <video controls>
+                <source src="media/video.mp4" type="video/mp4">
+                Browser tidak mendukung video.
+            </video>
+            <p>Video koleksi MEDIA LAB</p>
+        </div>
+
+        <!-- AUDIO -->
+        <div class="media-card">
+            <h3>My Audio</h3>
+            <div class="audio-icon">♫</div>
+            <audio controls>
+                <source src="media/audio.mp3" type="audio/mpeg">
+                Browser tidak mendukung audio.
+            </audio>
+            <p>Audio koleksi MEDIA LAB</p>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 MEDIA LAB | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
